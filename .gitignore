@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Big or personal files - don't upload
+temp/
+models/
+voices/
+logs/
+notes/
+tests/stt_samples/
+conversations/
+.env
+.env.*
+!.env.example
